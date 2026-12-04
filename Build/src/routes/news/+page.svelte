@@ -1,5 +1,5 @@
 <script>
-	import SpotlightCard from '$lib/components/SpotlightCard.svelte';
+	import SpotlightCard from '#lib/components/SpotlightCard.svelte';
 	export let data;
 
 	let email = '';
@@ -13,6 +13,7 @@
 		alert('Thank you for subscribing!');
 	}
 
+	/** @param {string} dateString */
 	function formatDate(dateString) {
 		const date = new Date(dateString);
 		return date.toLocaleDateString('en-US', {

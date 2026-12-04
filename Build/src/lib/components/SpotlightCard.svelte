@@ -16,7 +16,7 @@
 		/>
 		{#if category}
 			<div
-				class="absolute left-4 top-4 rounded-full bg-[#316354] px-3 py-1 text-sm font-medium text-white"
+				class="absolute top-4 left-4 rounded-full bg-[#316354] px-3 py-1 text-sm font-medium text-white"
 			>
 				{category}
 			</div>

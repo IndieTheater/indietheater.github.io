@@ -1,41 +1,28 @@
 import tailwindcss from '@tailwindcss/vite';
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
+import { mdsvex } from 'mdsvex';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-        plugins: [tailwindcss(), sveltekit()],
-        test: {
-                projects: [
-                        {
-                                extends: './vite.config.ts',
-                                test: {
-                                        name: 'client',
-                                        environment: 'browser',
-                                        browser: {
-                                                enabled: true,
-                                                provider: 'playwright',
-                                                instances: [{ browser: 'chromium' }]
-                                        },
-                                        include: ['src/**/*.svelte.{test,spec}.{js,ts}'],
-                                        exclude: ['src/lib/server/**'],
-                                        setupFiles: ['./vitest-setup-client.ts']
-                                }
-                        },
-                        {
-                                extends: './vite.config.ts',
-                                test: {
-                                        name: 'server',
-                                        environment: 'node',
-                                        include: ['src/**/*.{test,spec}.{js,ts}'],
-                                        exclude: ['src/**/*.svelte.{test,spec}.{js,ts}']
-                                }
-                        }
-                ]
-        },
-        server: {
-                host: '0.0.0.0',
-                port: 5000,
-                strictPort: true,
-                allowedHosts: true
-        }
+	plugins: [
+		tailwindcss(),
+		mdsvex({
+			extensions: ['.md', '.svx']
+		}),
+		sveltekit({
+			adapter: adapter({
+				fallback: 'index.html'
+			}),
+			extensions: ['.svelte', '.md', '.svx'],
+			preprocess: [vitePreprocess()]
+		})
+	],
+	server: {
+		host: '0.0.0.0',
+		port: 5000,
+		strictPort: true,
+		allowedHosts: true
+	}
 });

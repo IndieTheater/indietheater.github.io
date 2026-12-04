@@ -1,9 +1,10 @@
 <script>
 	import { Film, Users, Newspaper, TrendingUp } from 'lucide-svelte';
-	import SpotlightCard from '$lib/components/SpotlightCard.svelte';
+	import SpotlightCard from '#lib/components/SpotlightCard.svelte';
 
 	export let data;
 
+	/** @param {string} dateString */
 	function formatDate(dateString) {
 		const date = new Date(dateString);
 		return date.toLocaleDateString('en-US', {
@@ -36,7 +37,7 @@
 
 	<!-- Hero Content -->
 	<div class="relative z-10 mx-auto max-w-4xl px-6 text-center">
-		<h1 class="mb-6 text-5xl font-extrabold leading-tight text-white md:text-7xl">
+		<h1 class="mb-6 text-5xl leading-tight font-extrabold text-white md:text-7xl">
 			<span class="block"> IndieTheater </span>
 		</h1>
 		<p class="mx-auto mb-8 max-w-2xl text-xl leading-relaxed text-gray-200 md:text-2xl">

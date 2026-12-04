@@ -1,4 +1,4 @@
-Bu<script lang="ts">
+<script lang="ts">
 	import type { PageData } from './$types';
 
 	export let data: PageData;
@@ -21,7 +21,7 @@ Bu<script lang="ts">
 			/>
 		{/if}
 
-		<h1 class="mb-4 text-4xl font-bold text-gray-900 dark:text-white md:text-5xl">
+		<h1 class="mb-4 text-4xl font-bold text-gray-900 md:text-5xl dark:text-white">
 			{metadata?.title || 'Untitled Show'}
 		</h1>
 
@@ -95,7 +95,7 @@ Bu<script lang="ts">
 
 	<!-- Content -->
 	<div
-		class="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-a:text-[#316354] hover:prose-a:text-[#70AD95] dark:prose-a:text-[#70AD95] dark:hover:prose-a:text-[#316354]"
+		class="prose prose-lg dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-a:text-[#316354] hover:prose-a:text-[#70AD95] dark:prose-a:text-[#70AD95] dark:hover:prose-a:text-[#316354] max-w-none"
 	>
 		<svelte:component this={component} />
 	</div>

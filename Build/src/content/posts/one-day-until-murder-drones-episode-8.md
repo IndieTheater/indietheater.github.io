@@ -1,17 +1,17 @@
 ---
-title: "One Day Until Murder Drones Episode 8!"
-date: "2024-08-22"
-author: "NellowTCS"
-tags: ["Murder Drones", "Episode", "Glitch Productions"]
-thumbnail: "/assets/posts/ep8.jpg"
-excerpt: "The series finale is almost here! Get ready for the epic conclusion to Murder Drones."
+title: 'One Day Until Murder Drones Episode 8!'
+date: '2024-08-22'
+author: 'NellowTCS'
+tags: ['Murder Drones', 'Episode', 'Glitch Productions']
+thumbnail: '/assets/posts/ep8.jpg'
+excerpt: 'The series finale is almost here! Get ready for the epic conclusion to Murder Drones.'
 ---
 
 # It's Finally Here!
 
 The long-awaited final episode of the underrated series Murder Drones is releasing **tomorrow**!!!
 
-## Theories 
+## Theories
 
 Some theories about the plot of the episode include:
 

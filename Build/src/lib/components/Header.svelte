@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { House, Tv, User, Newspaper, Info } from 'lucide-svelte';
 
 	let isDark = false;
@@ -64,11 +64,11 @@
 			{#each navItems as item}
 				<a
 					href={item.href}
-					class="nav-link {$page.url.pathname === item.href ||
-					($page.url.pathname.startsWith(item.href + '/') && item.href !== '/')
+					class="nav-link {page.url.pathname === item.href ||
+					(page.url.pathname.startsWith(item.href + '/') && item.href !== '/')
 						? 'active'
 						: ''}"
-					aria-current={$page.url.pathname === item.href ? 'page' : undefined}
+					aria-current={page.url.pathname === item.href ? 'page' : undefined}
 				>
 					{#if item.icon}
 						<svelte:component this={item.icon} class="mr-1 inline h-5 w-5" />
@@ -138,11 +138,11 @@
 			{#each navItems as item}
 				<a
 					href={item.href}
-					class="mobile-nav-link {$page.url.pathname === item.href ||
-					($page.url.pathname.startsWith(item.href + '/') && item.href !== '/')
+					class="mobile-nav-link {page.url.pathname === item.href ||
+					(page.url.pathname.startsWith(item.href + '/') && item.href !== '/')
 						? 'active'
 						: ''}"
-					aria-current={$page.url.pathname === item.href ? 'page' : undefined}
+					aria-current={page.url.pathname === item.href ? 'page' : undefined}
 					on:click={closeMobileMenu}
 				>
 					{#if item.icon}

@@ -1,9 +1,9 @@
 ---
-title: "Lackadaisy"
-creator: "Lackadaisy Animation"
-releaseDate: ""
+title: 'Lackadaisy'
+creator: 'Lackadaisy Animation'
+releaseDate: ''
 genre: []
-thumbnail: "/assets/shows/lackadaisy.png"
+thumbnail: '/assets/shows/lackadaisy.png'
 ---
 
 **Lackadaisy** is a 1920s-inspired animated series with jazz, crime, and feline charm.

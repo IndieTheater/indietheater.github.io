@@ -1,10 +1,10 @@
 ---
 title: "'Bite Me' by AJDspirito Easter Eggs"
-date: "2024-08-30"
-author: "NellowTCS"
-tags: ["Murder Drones", "Music", "Analysis", "Cyn"]
-thumbnail: "/assets/posts/bite-me-cyn.jpg"
-excerpt: "A deep dive into the hidden meanings and Season 2 hints in the Episode 8 song, Bite Me."
+date: '2024-08-30'
+author: 'NellowTCS'
+tags: ['Murder Drones', 'Music', 'Analysis', 'Cyn']
+thumbnail: '/assets/posts/bite-me-cyn.jpg'
+excerpt: 'A deep dive into the hidden meanings and Season 2 hints in the Episode 8 song, Bite Me.'
 ---
 
 "Bite Me" by AJDspirito just released on YouTube and, as I listened to it, I realized a few things:
@@ -20,25 +20,25 @@ excerpt: "A deep dive into the hidden meanings and Season 2 hints in the Episode
 
 ### First Verse
 
-During the first verse it says *"As she waits at dawn, lookin' for a way to escape her lonely heart."* 
+During the first verse it says _"As she waits at dawn, lookin' for a way to escape her lonely heart."_
 
 As the song is from the point of Cynessa, this shows that Cynessa wanted to be with N but, as Uzi and N are (now officially) dating, she is unable to, and so wants to "escape."
 
-Also during verse 1, Cynessa says *"Let them swallow you"* - hinting that her plan was to get swallowed by Uzi (to be with N or to bide her time for revenge).
+Also during verse 1, Cynessa says _"Let them swallow you"_ - hinting that her plan was to get swallowed by Uzi (to be with N or to bide her time for revenge).
 
 ### Chorus - Season 2 Hint?
 
-During the chorus, this line is sung: *"I'm not done, believe me"* - hinting at a possible Season 2. This could mean Cyn isn't truly gone and may return.
+During the chorus, this line is sung: _"I'm not done, believe me"_ - hinting at a possible Season 2. This could mean Cyn isn't truly gone and may return.
 
 ### Second Verse
 
-The lyrics state: *"Eat my heart, take my soul, let it burn you/ I won't let go/ What's on my mind? Well, I'm the farthest gone, you'll find/ You should take a look inside."*
+The lyrics state: _"Eat my heart, take my soul, let it burn you/ I won't let go/ What's on my mind? Well, I'm the farthest gone, you'll find/ You should take a look inside."_
 
 Cyn shows how once Uzi swallows her, she isn't going to leave. She also taunts Uzi by telling her that she should look inside herself for the Solver, as they are now one.
 
 ### Bridge
 
-Finally, during the bridge, Cynessa says *"We won't let them know"* - mimicking when she says to N *"It's okay N, I haven't been honest with V yet."* 
+Finally, during the bridge, Cynessa says _"We won't let them know"_ - mimicking when she says to N _"It's okay N, I haven't been honest with V yet."_
 
 This might mean that Cynessa is partially in control of Uzi, and Uzi, for some reason, is not revealing it (she could be being forced to not reveal it).
 
@@ -50,4 +50,4 @@ This song adds so much depth to the finale and opens up possibilities for the st
 
 ---
 
-*Watch "Bite Me" by AJDspirito on YouTube and let us know what hidden meanings you discovered!*
+_Watch "Bite Me" by AJDspirito on YouTube and let us know what hidden meanings you discovered!_

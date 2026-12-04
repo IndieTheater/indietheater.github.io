@@ -1,18 +1,18 @@
 ---
-name: "GLITCH Productions"
-founded: "2019"
-location: "Australia"
-knownFor: ["Murder Drones", "The Amazing Digital Circus", "Meta Runner"]
-thumbnail: "/assets/creators/glitchprod.png"
-website: "https://glitchproductions.com"
-youtube: "https://www.youtube.com/@GLITCH"
+name: 'GLITCH Productions'
+founded: '2019'
+location: 'Australia'
+knownFor: ['Murder Drones', 'The Amazing Digital Circus', 'Meta Runner']
+thumbnail: '/assets/creators/glitchprod.png'
+website: 'https://glitchproductions.com'
+youtube: 'https://www.youtube.com/@GLITCH'
 ---
 
 **GLITCH Productions** is an independent animation studio founded by Kevin and Luke Lerdwichagul (SMG4) in 2019, specializing in high-quality serialized animated content on YouTube.
 
 The studio has become one of the most successful independent animation companies, known for producing cinematic-quality shows with compelling narratives, complex characters, and stunning visuals. Their shows have collectively garnered hundreds of millions of views.
 
-GLITCH is particularly notable for supporting new creators - both *Murder Drones* (created by Liam Vickers) and *The Amazing Digital Circus* (created by Gooseworx) were passion projects that GLITCH helped bring to life with full production support.
+GLITCH is particularly notable for supporting new creators - both _Murder Drones_ (created by Liam Vickers) and _The Amazing Digital Circus_ (created by Gooseworx) were passion projects that GLITCH helped bring to life with full production support.
 
 ### Notable Shows
 
@@ -26,6 +26,7 @@ GLITCH is particularly notable for supporting new creators - both *Murder Drones
 ### Studio Philosophy
 
 GLITCH Productions focuses on:
+
 - Supporting independent creators and their visions
 - High-quality production values
 - Serialized storytelling with continuity
@@ -37,6 +38,7 @@ GLITCH Productions focuses on:
 The studio has proven that independent animation can compete with traditional studios in terms of quality and audience engagement, paving the way for other indie creators.
 
 ### Links
+
 - [Website](https://glitchproductions.com)
 - [YouTube](https://www.youtube.com/@GLITCH)
 - [Twitter/X](https://twitter.com/glitch_prod)

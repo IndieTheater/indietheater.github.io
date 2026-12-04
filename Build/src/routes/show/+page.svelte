@@ -1,5 +1,5 @@
 <script>
-	import SpotlightCard from '$lib/components/SpotlightCard.svelte';
+	import SpotlightCard from '#lib/components/SpotlightCard.svelte';
 	export let data;
 </script>
 

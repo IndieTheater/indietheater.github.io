@@ -21,7 +21,7 @@
 			/>
 		{/if}
 
-		<h1 class="mb-4 text-4xl font-bold text-gray-900 dark:text-white md:text-5xl">
+		<h1 class="mb-4 text-4xl font-bold text-gray-900 md:text-5xl dark:text-white">
 			{metadata?.name || 'Unknown Creator'}
 		</h1>
 
@@ -63,7 +63,7 @@
 
 		{#if metadata?.knownFor && metadata.knownFor.length > 0}
 			<div class="mt-4">
-				<h3 class="mb-2 text-sm font-semibold uppercase text-gray-500 dark:text-gray-400">
+				<h3 class="mb-2 text-sm font-semibold text-gray-500 uppercase dark:text-gray-400">
 					Known For
 				</h3>
 				<div class="flex flex-wrap gap-2">
@@ -119,7 +119,7 @@
 
 	<!-- Content -->
 	<div
-		class="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-a:text-[#316354] hover:prose-a:text-[#70AD95] dark:prose-a:text-[#70AD95] dark:hover:prose-a:text-[#316354]"
+		class="prose prose-lg dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-a:text-[#316354] hover:prose-a:text-[#70AD95] dark:prose-a:text-[#70AD95] dark:hover:prose-a:text-[#316354] max-w-none"
 	>
 		<svelte:component this={component} />
 	</div>
