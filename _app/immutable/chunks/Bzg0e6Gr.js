@@ -1,0 +1,1 @@
+import{n}from"./Bbkvzshl.js";import"./DZuz26Vu.js";new TextEncoder;function t(t,e,r){throw e!==void 0&&typeof e!=`string`&&({message:e,...r}=e),new n({...r,status:t,message:e??`Error: ${t}`})}export{t};
